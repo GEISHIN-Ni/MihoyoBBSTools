@@ -1,7 +1,7 @@
 #这里控制整个config文件是否启用
 enable: true
 #config的版本
-version: 14
+version: 15
 # todo功能
 push: ""
 account:
@@ -10,6 +10,7 @@ account:
   stuid: ""
   stoken: ""
   mid: ""
+  end_date: ""
 device:
   name: "Xiaomi MI 6"
   model: "Mi 6"
